@@ -14,6 +14,8 @@ function App() {
   return (
     <div className={"App " + (isDarkMode ? "dark" : "light")}>
       <Header isDarkMode={isDarkMode} onDarkModeClick={handleDarkModeClick} />
+
+      {/* ShoppingList component thats sent items prop from useState*/}
       <ShoppingList items={items} />
     </div>
   );
